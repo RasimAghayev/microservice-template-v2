@@ -1,0 +1,42 @@
+# Code Owners
+
+# Global owners
+* @RasimAghayev
+
+# Documentation
+/docs/ @RasimAghayev
+README.md @RasimAghayev
+CONTRIBUTING.md @RasimAghayev
+CODE_OF_CONDUCT.md @RasimAghayev
+SECURITY.md @RasimAghayev
+SUPPORT.md @RasimAghayev
+CHANGELOG.md @RasimAghayev
+LICENSE @RasimAghayev
+ACCESSIBILITY.md @RasimAghayev
+
+# Configuration
+.github/ @RasimAghayev
+.gitignore @RasimAghayev
+.gitlab-ci.yml @RasimAghayev
+Makefile @RasimAghayev
+
+# Core template
+templates/ @RasimAghayev
+
+# Stack-specific
+/templates/go-microservice/ @RasimAghayev
+/templates/java-microservice/ @RasimAghayev
+/templates/python-microservice/ @RasimAghayev
+/templates/node-microservice/ @RasimAghayev
+/templates/rust-microservice/ @RasimAghayev
+
+# Infrastructure
+/kubernetes/ @RasimAghayev
+/docker/ @RasimAghayev
+
+# CI/CD
+.github/workflows/ @RasimAghayev
+
+# Security - require review from security team
+SECURITY.md @RasimAghayev
+.github/dependabot.yml @RasimAghayev
