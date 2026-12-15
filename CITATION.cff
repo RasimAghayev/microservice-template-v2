@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "microservice-template-v2"
+abstract: "Production-ready multi-stack microservice template for rapid project initialization. Supports Go, Java, Python, Node.js, and Rust with Docker, Kubernetes, Helm, observability, security, and CI/CD built-in."
+type: software
+authors:
+  - family-names: "Aghayev"
+    given-names: "Rasim"
+repository-code: "https://github.com/RasimAghayev/microservice-template-v2"
+license: MIT
+version: "0.1.0"
+date-released: "2026-12-15"
+keywords: []
